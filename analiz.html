@@ -6,15 +6,15 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Nexus · Teklif sayfası analizi</title>
 <meta name="theme-color" content="#120B21">
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <script src="config.js"></script>
 <style>
-:root{--bg:#120B21;--bg2:#1E1233;--card:#261845;--line:rgba(255,255,255,.1);--text:#F4F0FF;--muted:#B5A9D6;--magenta:#FF2E93;--indigo:#6366F1;--violet:#A855F7;--grad:linear-gradient(120deg,#FF2E93,#6366F1);--mono:'JetBrains Mono',ui-monospace,monospace;--sans:'Space Grotesk',system-ui,sans-serif}
+:root{--bg:#120B21;--bg2:#1E1233;--card:#261845;--line:rgba(255,255,255,.1);--text:#F4F0FF;--muted:#B5A9D6;--magenta:#FF2E93;--indigo:#6366F1;--violet:#A855F7;--grad:linear-gradient(120deg,#FF2E93,#6366F1);--mono:'Space Grotesk',system-ui,sans-serif;--sans:'Space Grotesk',system-ui,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:var(--sans);background:var(--bg);color:var(--text);line-height:1.5;min-height:100vh;background-image:radial-gradient(50rem 26rem at 90% -10%,rgba(99,102,241,.22),transparent 60%),radial-gradient(40rem 24rem at -10% 10%,rgba(255,46,147,.14),transparent 60%)}
 .wrap{max-width:980px;margin:0 auto;padding:20px}
 header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:6px 0 22px}
-.logo{font-weight:700}.logo span{font-family:var(--mono);color:var(--magenta);margin-right:6px}
+.logo{font-weight:700}
 h1{font-size:clamp(26px,5vw,40px);letter-spacing:-.02em}
 .sub{color:var(--muted);font-size:14px;margin-top:4px}
 .mono{font-family:var(--mono)}
@@ -51,9 +51,9 @@ h1{font-size:clamp(26px,5vw,40px);letter-spacing:-.02em}
 <body>
 <div class="wrap">
   <header>
-    <div><div class="logo"><span>&lt;/&gt;</span>Nexus Business</div>
+    <div><div class="logo">Nexus Business</div>
       <h1>Teklif sayfası analizi</h1>
-      <p class="sub">Yılbaşı öncesi son gün fırsatı sayfasına gelenler ve tıklananlar.</p></div>
+      <p class="sub">Teklif sayfasına gelenler ve tıklananlar.</p></div>
     <div class="live" id="live"><i></i><span id="upd">yükleniyor…</span></div>
   </header>
 
@@ -71,21 +71,21 @@ h1{font-size:clamp(26px,5vw,40px);letter-spacing:-.02em}
       <button data-d="1" class="on">Bugün</button><button data-d="7">7 gün</button><button data-d="14">14 gün</button><button data-d="30">30 gün</button>
     </div>
     <div class="grid">
-      <div class="stat"><small>// sayfa görüntüleme</small><b id="s-view">–</b><em id="s-view-t"></em></div>
-      <div class="stat"><small>// paket tıklaması</small><b id="s-click">–</b><em>"Bu paketi istiyorum"</em></div>
-      <div class="stat"><small>// DM çağrısı</small><b id="s-dm">–</b><em>"Instagram'dan yaz"</em></div>
-      <div class="stat"><small>// whatsapp</small><b id="s-wa">–</b><em>buton + örnek mesaj + son çağrı</em></div>
-      <div class="stat"><small>// tıklama oranı</small><b id="s-rate">–</b><em>tıklama / görüntüleme</em></div>
+      <div class="stat"><small>Sayfa görüntüleme</small><b id="s-view">–</b><em id="s-view-t"></em></div>
+      <div class="stat"><small>Paket tıklaması</small><b id="s-click">–</b></div>
+      <div class="stat"><small>DM çağrısı</small><b id="s-dm">–</b></div>
+      <div class="stat"><small>Whatsapp</small><b id="s-wa">–</b></div>
+      <div class="stat"><small>Tıklama oranı</small><b id="s-rate">–</b></div>
     </div>
 
     <div class="panel"><h2>Günlük ziyaret</h2><div class="bars" id="bars"></div></div>
 
     <div class="panel"><h2>Hangi paket ilgi görüyor?</h2>
       <div id="pk"></div>
-      <p class="note">Sayılar seçili zaman aralığına göredir. GoatCounter veriyi birkaç dakika gecikmeli işleyebilir.</p>
+      
     </div>
 
-    <p class="note"><a class="btn" id="panel" href="#" target="_blank" rel="noopener">GoatCounter panelini aç (ülke, cihaz, nereden geldi)</a></p>
+    <p class="note"><a class="btn" id="panel" href="#" target="_blank" rel="noopener">GoatCounter panelini aç</a></p>
   </div>
 </div>
 

@@ -9,14 +9,14 @@
 <script src="config.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{
   --bg:#120B21; --bg2:#1E1233; --card:#261845; --line:rgba(255,255,255,.1);
   --text:#F4F0FF; --muted:#B5A9D6;
   --magenta:#FF2E93; --indigo:#6366F1; --violet:#A855F7;
   --grad:linear-gradient(120deg,#FF2E93,#6366F1);
-  --mono:'JetBrains Mono',ui-monospace,monospace;
+  --mono:'Space Grotesk',system-ui,sans-serif;
   --sans:'Space Grotesk',system-ui,-apple-system,Segoe UI,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -31,7 +31,7 @@ a{color:inherit}
 /* top bar */
 .top{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
 .logo{font-weight:700;letter-spacing:.02em;text-decoration:none}
-.logo span{font-family:var(--mono);color:var(--magenta);margin-right:6px}
+
 .top a.ig{font-family:var(--mono);font-size:13px;color:var(--muted);text-decoration:none}
 .top a.ig:hover{color:var(--text)}
 
@@ -91,7 +91,7 @@ h2{font-size:clamp(26px,4vw,38px);letter-spacing:-.01em;margin-bottom:8px}
 .pk .ribbon{position:absolute;top:-13px;left:24px;font-family:var(--mono);font-size:11.5px;padding:5px 12px;border-radius:999px;background:var(--grad);color:#fff}
 .pk .code{font-family:var(--mono);color:var(--violet);font-size:13px}
 .pk h3{font-size:24px;margin:6px 0 4px}
-.pk .for{color:var(--muted);font-size:14px;min-height:42px}
+.pk .for{color:var(--muted);font-size:15px;min-height:0}
 .price{margin:18px 0 4px;font-size:44px;font-weight:700;letter-spacing:-.02em}
 .price small{font-size:18px;font-weight:500;color:var(--muted);margin-left:4px}
 .once{font-family:var(--mono);font-size:12px;color:var(--muted);margin-bottom:18px}
@@ -157,27 +157,25 @@ footer a{color:var(--text)}
 
 <div class="wrap">
   <div class="top">
-    <a class="logo" href="https://nexusbusiness.tech"><span>&lt;/&gt;</span>Nexus Business</a>
+    <a class="logo" href="https://nexusbusiness.tech">Nexus Business</a>
     <a class="ig" href="https://instagram.com/nexus_biz">@nexus_biz</a>
   </div>
 
   <header class="hero">
     <span class="badge"><i></i> Sadece 1 gün · 30 Kasım</span>
     <h1>Yeni yıla <span class="gtext">yayında</span> girin.</h1>
-    <p class="lead">Bu fiyatlar yalnızca 1 gün geçerli: 30 Kasım gece 23:59'a kadar. Her pakette yönetim paneli var: siteyi yıllarca yazılımcıya ihtiyaç duymadan kendiniz düzenlersiniz.</p>
+    <p class="lead">Fiyatlar yalnızca bugün, gece 23:59'a kadar geçerli.</p>
     <div class="count" id="count" aria-live="off">
       <div><b id="h">00</b><small>saat</small></div>
       <div><b id="m">00</b><small>dakika</small></div>
       <div><b id="s">00</b><small>saniye</small></div>
     </div>
-    <div class="count-note" id="note">// teklifler sadece 1 gün sürer, bu gece 23:59'da biter</div>
+    <div class="count-note" id="note">Teklifler sadece 1 gün sürer, bu gece 23:59'da biter</div>
     <a class="btn" href="#paketler">Paketlere göz at ↓</a>
   </header>
 
   <section class="sec" aria-labelledby="neden">
-    <div class="eyebrow">// neden şimdi?</div>
     <h2 id="neden">Müşteri sizi <span class="gtext">bulamıyorsa</span>, yok demektir.</h2>
-    <p class="sub">Bugünün müşterisi önce arar, sonra karar verir. Aşağıdakiler her gün yaşanıyor.</p>
   </section>
 </div>
 
@@ -206,9 +204,7 @@ footer a{color:var(--text)}
           <text x="160" y="163" text-anchor="middle" fill="#FF2E93" style="font-family:var(--mono);font-size:15.3px;font-weight:600">siz neredesiniz?</text>
         </g>
       </svg>
-      <span class="tag">// arama</span>
       <h3>Müşteriler Google'da arıyor. Potansiyel müşterini kaçırma!</h3>
-      <p>Aradığında rakibini bulan kişi, sana hiç ulaşmadan karar verir.</p>
     </article>
 
     <!-- 2 YIĞIN GÖNDERİ -->
@@ -227,9 +223,7 @@ footer a{color:var(--text)}
           <path d="M16 -34 q4 6 0 10 q-4 -4 0 -10z" fill="#6366F1"><animate attributeName="opacity" values="0;1;0" dur="1.6s" repeatCount="indefinite"/></path></g>
         <text x="272" y="156" text-anchor="middle" fill="#FF2E93" style="font-family:var(--mono);font-size:13px;font-weight:600">vazgeçti ✕</text>
       </svg>
-      <span class="tag">// yorgunluk</span>
       <h3>Yığın gönderiler arasında hizmetlerini inceletirsen müşteri yorulur, vazgeçer.</h3>
-      <p>Fiyat, hizmet, iletişim tek yerde değilse müşteri bu döngüde kaybolur.</p>
     </article>
 
     <!-- 3 YÖNETİM PANELİ (geniş) -->
@@ -261,9 +255,7 @@ footer a{color:var(--text)}
         <g><animateMotion dur="8s" repeatCount="indefinite" keyTimes="0;.16;.3;.5;.62;.72;1" calcMode="linear" keyPoints="0;.15;.3;.5;.7;.85;1" path="M170 70 L120 133 L120 133 L100 172 L100 172 L160 190"/>
           <path d="M0 0 L0 17 L5 13 L9 21 L12 19.5 L8 12 L14 12z" fill="#fff" stroke="#1E1233" stroke-width="1.2"/></g>
       </svg>
-      <span class="tag">// yönetim paneli</span>
-      <h3>Siteni sen yönet. Yıllarca yazılımcıya ihtiyaç duymadan.</h3>
-      <p>Metni, fiyatı, fotoğrafı panelden değiştir. Kaydet'e bastığın an sitede yayında.</p>
+      <h3>Yıllarca yazılımcıya ihtiyaç duymadan siteni sen yönet.</h3>
     </article>
 
     <!-- 4 BEKLEME -->
@@ -280,9 +272,7 @@ footer a{color:var(--text)}
           <circle r="14" fill="#22c55e"/><path d="M-6 0 l4.5 5 l8 -10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
         <text x="18" y="173" fill="#FF2E93" style="font-family:var(--mono);font-size:13px;font-weight:600">10 saniye</text>
       </svg>
-      <span class="tag">// bağımsızlık</span>
       <h3>Küçük bir değişiklik için günlerce beklemek yok.</h3>
-      <p>Fiyat güncellemesi, yeni duyuru, yeni fotoğraf: yazılımcıya yazmadan sen yaparsın.</p>
     </article>
 
     <!-- 5 GÜVEN -->
@@ -295,9 +285,7 @@ footer a{color:var(--text)}
         <g transform="translate(236 118)"><g><animateTransform attributeName="transform" type="scale" values="0;0;1.25;1;1;0" keyTimes="0;.1;.25;.33;.9;1" dur="5s" repeatCount="indefinite"/>
           <circle r="34" fill="#6366F1" fill-opacity=".28" stroke="#818cf8" stroke-width="3"/><path d="M-15 0 l10 11 l20 -23" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g></g>
       </svg>
-      <span class="tag">// güven</span>
       <h3>Sitesi olan işletmeye daha çabuk güvenilir.</h3>
-      <p>Adresin, fiyatın ve işin tek bakışta görünür; müşteri tereddüt etmez.</p>
     </article>
 
     <!-- 6 DM'DE KAYIP -->
@@ -311,9 +299,7 @@ footer a{color:var(--text)}
         <g><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.6;.7;.95;1" dur="7s" repeatCount="indefinite"/><text x="92" y="157" fill="#cfc6ec" style="font-family:var(--mono);font-size:13px">3 saat sonra müşteri</text>
         <text x="92" y="173" fill="#FF2E93" style="font-family:var(--mono);font-size:13px;font-weight:600">başka yerde →</text></g>
       </svg>
-      <span class="tag">// DM'de kayıp</span>
-      <h3>Aynı soruyu tek tek cevaplamak vakit alır; vakit müşteri kaybettirir.</h3>
-      <p>Sık sorulanlar sitede hazır dursun, sen sadece ciddi talebe yaz.</p>
+      <h3>Aynı soruyu tek tek cevaplamak vakit kaybettirir.</h3>
     </article>
 
     <!-- 7 7/24 -->
@@ -330,9 +316,7 @@ footer a{color:var(--text)}
         <g opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;.45;.55;.7;1" dur="8s" repeatCount="indefinite"/><rect x="236" y="96" width="70" height="22" rx="11" fill="#FF2E93"><animateTransform attributeName="transform" type="translate" values="0 10;0 -18" keyTimes="0;1" dur="8s" repeatCount="indefinite" additive="sum"/></rect></g>
         <text x="271" y="111" text-anchor="middle" fill="#fff" style="font-family:var(--mono);font-size:11.8px;font-weight:700" opacity="0">+1 sipariş<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;.45;.55;.7;1" dur="8s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 10;0 -18" dur="8s" repeatCount="indefinite"/></text>
       </svg>
-      <span class="tag">// kapanmayan dükkan</span>
       <h3>Sen uyurken de satış yapan bir vitrin.</h3>
-      <p>Site gece 02:00'de de açık; sipariş sabaha panelinde seni bekler.</p>
     </article>
 
     <!-- 8 YILBAŞI -->
@@ -356,23 +340,20 @@ footer a{color:var(--text)}
           <animate attributeName="opacity" values="0;0;1;0" keyTimes="0;.25;.55;1" dur="3.5s" repeatCount="indefinite"/>
         </g>
       </svg>
-      <span class="tag">// zamanlama</span>
       <h3>Yılbaşı alışverişi başlamadan yayında ol.</h3>
-      <p>Aralıkta herkes arıyor, kıyaslıyor, sipariş veriyor. Sitenin o sırada hazır olması gerekir.</p>
     </article>
 
   </div>
 </div>
 
-<div class="flow-hint">kaydırın ⟷</div>
+<div class="flow-hint">Kaydırın</div>
 
 <div class="wrap">
   <section class="sec" id="paketler" aria-labelledby="pk">
     <div class="pk-head">
       <div>
-        <div class="eyebrow">// sadece 1 gün: 30 kasım</div>
         <h2 id="pk">Üç paket, <span class="gtext">tek ekip, tek dil.</span></h2>
-        <p class="sub">Sağa kaydırarak paketleri karşılaştırın. Her pakette yönetim paneli dahil.</p>
+        <p class="sub">Sağa kaydırın. Her pakette yönetim paneli dahil.</p>
       </div>
       <div class="arrows">
         <button id="prev" aria-label="Önceki paket">←</button>
@@ -383,57 +364,53 @@ footer a{color:var(--text)}
     <div class="rail" id="rail" tabindex="0" aria-label="Paketler, yatay kaydırılabilir">
 
       <article class="pk" data-name="Vitrin Paketi">
-        <span class="code">&lt;vitrin /&gt;</span>
         <h3>Vitrin Paketi</h3>
-        <p class="for">Google'da görünmek ve güven vermek isteyen işletmeler için.</p>
+        <p class="for">Google'da görünmek isteyenlere.</p>
         <div class="price" data-price="7900">0<small>₺</small></div>
-        <div class="once">// tek seferlik · sadece 1 gün geçerli</div>
+        <div class="once">Tek seferlik · sadece 1 gün</div>
         <ul>
-          <li>Tek sayfa tanıtım sitesi</li><li>Mobil uyumlu modern tasarım</li><li>WhatsApp ve Instagram yönlendirme butonları</li><li>Temel SEO ve Google'da görünürlük ayarı</li><li class="panel"><span><b>Yönetim paneli dahil:</b> yazı, fiyat ve fotoğrafı yazılımcıya ihtiyaç duymadan siz değiştirirsiniz.</span></li>
+          <li>Tek sayfa tanıtım sitesi</li><li>Mobil uyumlu tasarım</li><li>WhatsApp ve Instagram butonları</li><li class="panel"><span><b>Yönetim paneli dahil.</b> Yazılımcısız kendiniz düzenleyin.</span></li>
         </ul>
         <button class="btn" data-pk="Vitrin Paketi">Bu paketi istiyorum</button>
       </article>
 
       <article class="pk hot" data-name="Büyüme Paketi">
-        <span class="ribbon">// en çok tercih edilen</span>
-        <span class="code">&lt;buyume /&gt;</span>
+        <span class="ribbon">En çok tercih edilen</span>
         <h3>Büyüme Paketi</h3>
-        <p class="for">Hizmetlerini, galerisini ve referanslarını düzenli sunmak isteyenler için.</p>
+        <p class="for">Hizmetlerini düzenli sunmak isteyenlere.</p>
         <div class="price" data-price="13800">0<small>₺</small></div>
-        <div class="once">// tek seferlik · sadece 1 gün geçerli</div>
+        <div class="once">Tek seferlik · sadece 1 gün</div>
         <ul>
-          <li>Çok sayfalı profesyonel web sitesi</li><li>Hizmetler, hakkımızda, galeri, iletişim</li><li>Teklif / randevu formu</li><li>SEO ve hız optimizasyonu</li><li class="panel"><span><b>Yönetim paneli dahil:</b> sayfaları, galeriyi ve fiyatları kod bilmeden siz güncellersiniz.</span></li>
+          <li>Çok sayfalı site</li><li>Teklif / randevu formu</li><li>SEO ve hız ayarı</li><li class="panel"><span><b>Yönetim paneli dahil.</b> Yazılımcısız kendiniz düzenleyin.</span></li>
         </ul>
         <button class="btn" data-pk="Büyüme Paketi">Bu paketi istiyorum</button>
       </article>
 
       <article class="pk" data-name="E-Ticaret Paketi">
-        <span class="code">&lt;e-ticaret /&gt;</span>
         <h3>E-Ticaret Paketi</h3>
-        <p class="for">Ürünlerini online satmak ve siparişleri tek panelden yönetmek isteyenler için.</p>
+        <p class="for">Online satış yapmak isteyenlere.</p>
         <div class="price" data-price="26000">0<small>₺</small></div>
-        <div class="once">// tek seferlik · sadece 1 gün geçerli</div>
+        <div class="once">Tek seferlik · sadece 1 gün</div>
         <ul>
-          <li>Ürün, kategori ve stok yönetimi</li><li>Sepet ve güvenli ödeme altyapısı</li><li>Sipariş takibi ve kargo entegrasyonu</li><li>Mobil uyumlu mağaza ve SEO</li><li class="panel"><span><b>Yönetim paneli dahil:</b> ürün ekler, fiyat ve stok değiştirirsiniz, yazılımcı gerekmez.</span></li>
+          <li>Ürün ve stok yönetimi</li><li>Sepet ve güvenli ödeme</li><li>Sipariş ve kargo takibi</li><li class="panel"><span><b>Yönetim paneli dahil.</b> Ürün ve fiyatı kendiniz güncelleyin.</span></li>
         </ul>
         <button class="btn" data-pk="E-Ticaret Paketi">Bu paketi istiyorum</button>
       </article>
 
     </div>
     <div class="dots" id="dots"><i class="on"></i><i></i><i></i></div>
-    <div class="hint">kaydırın ⟷ ya da oklara dokunun</div>
+    <div class="hint">Kaydırın</div>
   </section>
 
   <section class="final">
-    <div class="eyebrow">// son çağrı</div>
     <h2>Bugün yazın, <span class="gtext">yeni yıla hazır girin.</span></h2>
-    <p>Bir paket seçin, size Instagram'dan dönelim. Bu teklifler sadece 1 gün sürer: yalnızca 30 Kasım'da geçerli.</p>
+    <p>Bir paket seçin, size dönelim.</p>
     <a class="btn" href="https://ig.me/m/nexus_biz" id="dm">Instagram'dan yaz →</a><a class="btn wa-btn" id="waEnd" href="https://wa.me/905359443413?text=Merhaba%2C%2030%20Kas%C4%B1m%20f%C4%B1rsat%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp'tan yaz</a>
   </section>
 
   <footer>
     <a href="https://nexusbusiness.tech">nexusbusiness.tech</a> · <a href="https://instagram.com/nexus_biz">@nexus_biz</a><br>
-    Tek ekip, tek dil. Şeffaf süreç.
+    Tek ekip, tek dil.
   </footer>
 </div>
 
@@ -498,7 +475,7 @@ footer a{color:var(--text)}
       var m=msgs[k%msgs.length];k++;
       b.innerHTML='<span class="dots"><i></i><i></i><i></i></span>';b.removeAttribute('data-m');
       b.classList.add('show');
-      later(function(){b.innerHTML='<small>müşteri sorusu · dokun, gönder</small>'+m.replace(/</g,'&lt;');b.href=link(m);b.dataset.m=m},1000);
+      later(function(){b.innerHTML=''+m.replace(/</g,'&lt;');b.href=link(m);b.dataset.m=m},1000);
       later(function(){b.classList.remove('show')},5200);
       later(cycle,6000);
     }
