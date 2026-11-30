@@ -74,6 +74,7 @@ h1{font-size:clamp(26px,5vw,40px);letter-spacing:-.02em}
       <div class="stat"><small>// sayfa görüntüleme</small><b id="s-view">–</b><em id="s-view-t"></em></div>
       <div class="stat"><small>// paket tıklaması</small><b id="s-click">–</b><em>"Bu paketi istiyorum"</em></div>
       <div class="stat"><small>// DM çağrısı</small><b id="s-dm">–</b><em>"Instagram'dan yaz"</em></div>
+      <div class="stat"><small>// whatsapp</small><b id="s-wa">–</b><em>buton + örnek mesaj + son çağrı</em></div>
       <div class="stat"><small>// tıklama oranı</small><b id="s-rate">–</b><em>tıklama / görüntüleme</em></div>
     </div>
 
@@ -106,10 +107,10 @@ h1{font-size:clamp(26px,5vw,40px);letter-spacing:-.02em}
   function fmt(n){return n.toLocaleString('tr-TR')}
   var load=async function(){
     var from=ago(days-1),to=new Date();
-    var res=await Promise.all([get('TOTAL',from,to),get('dm-son-cagri',from,to)].concat(PK.map(function(p){return get(p[0],from,to)})));
-    var view=res[0],dm=res[1],pk=res.slice(2),click=pk.reduce(function(a,b){return a+b},0);
+    var res=await Promise.all([get('TOTAL',from,to),get('dm-son-cagri',from,to),get('whatsapp-buton',from,to),get('whatsapp-mesaj',from,to),get('whatsapp-son-cagri',from,to)].concat(PK.map(function(p){return get(p[0],from,to)})));
+    var view=res[0],dm=res[1];var wa=res[2]+res[3]+res[4];$('s-wa').textContent=fmt(wa);var pk=res.slice(5),click=pk.reduce(function(a,b){return a+b},0);
     $('s-view').textContent=fmt(view);$('s-click').textContent=fmt(click);$('s-dm').textContent=fmt(dm);
-    $('s-rate').textContent=view?('%'+(Math.min(100,(click+dm)/view*100)).toFixed(1).replace('.',',')):'–';
+    $('s-rate').textContent=view?('%'+(Math.min(100,(click+dm+wa)/view*100)).toFixed(1).replace('.',',')):'–';
     $('s-view-t').textContent=days===1?'bugün':'son '+days+' gün';
     var max=Math.max.apply(null,pk.concat([1]));
     $('pk').innerHTML=PK.map(function(p,i){return '<div class="row"><span>'+p[1]+'</span><b>'+fmt(pk[i])+'</b><div class="meter"><i style="width:'+Math.round(pk[i]/max*100)+'%"></i></div></div>'}).join('');
