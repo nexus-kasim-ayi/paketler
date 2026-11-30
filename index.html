@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nexus Business · Yılbaşı Öncesi Son Gün Fırsatı</title>
+<meta name="description" content="30 Kasım'a özel: yılbaşından önce yayına girin. E-ticaret ve web sitesi paketlerinde son gün fırsatı.">
+<meta name="theme-color" content="#120B21">
+<script src="config.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#120B21; --bg2:#1E1233; --card:#261845; --line:rgba(255,255,255,.1);
+  --text:#F4F0FF; --muted:#B5A9D6;
+  --magenta:#FF2E93; --indigo:#6366F1; --violet:#A855F7;
+  --grad:linear-gradient(120deg,#FF2E93,#6366F1);
+  --mono:'JetBrains Mono',ui-monospace,monospace;
+  --sans:'Space Grotesk',system-ui,-apple-system,Segoe UI,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--bg);color:var(--text);line-height:1.55;overflow-x:hidden;
+  background-image:radial-gradient(60rem 30rem at 85% -10%,rgba(99,102,241,.22),transparent 60%),radial-gradient(50rem 28rem at -10% 20%,rgba(255,46,147,.16),transparent 60%)}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.mono{font-family:var(--mono)}
+.gtext{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* top bar */
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font-weight:700;letter-spacing:.02em;text-decoration:none}
+.logo span{font-family:var(--mono);color:var(--magenta);margin-right:6px}
+.top a.ig{font-family:var(--mono);font-size:13px;color:var(--muted);text-decoration:none}
+.top a.ig:hover{color:var(--text)}
+
+/* hero */
+.hero{padding:34px 0 46px;text-align:center}
+.badge{display:inline-flex;gap:8px;align-items:center;font-family:var(--mono);font-size:12.5px;padding:7px 14px;border:1px solid rgba(255,46,147,.5);border-radius:999px;background:rgba(255,46,147,.1);color:#ffb3d6}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--magenta);animation:pulse 1.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,46,147,.7)}100%{box-shadow:0 0 0 10px rgba(255,46,147,0)}}
+h1{font-size:clamp(34px,6.4vw,64px);line-height:1.08;margin:22px auto 16px;max-width:15em;letter-spacing:-.02em}
+.hero p.lead{max-width:36em;margin:0 auto;color:var(--muted);font-size:clamp(16px,2.2vw,19px)}
+.count{display:flex;gap:10px;justify-content:center;margin:30px 0 8px}
+.count div{min-width:72px;padding:12px 10px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.count b{display:block;font-family:var(--mono);font-size:28px;font-weight:600}
+.count small{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.count-note{font-family:var(--mono);font-size:12.5px;color:var(--muted)}
+.btn{display:inline-block;margin-top:26px;padding:14px 26px;border-radius:12px;background:var(--grad);color:#fff;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-family:var(--sans);font-size:16px;box-shadow:0 10px 30px -10px rgba(255,46,147,.7);transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+
+/* section heads */
+.sec{padding:30px 0}
+.eyebrow{font-family:var(--mono);font-size:13px;color:var(--magenta);margin-bottom:8px}
+h2{font-size:clamp(26px,4vw,38px);letter-spacing:-.01em;margin-bottom:8px}
+.sub{color:var(--muted);max-width:40em}
+
+/* flowing cards */
+.flow{position:relative;overflow:hidden;margin-top:26px;padding:6px 0;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.track{display:flex;gap:20px;align-items:stretch;width:max-content;animation:drift 80s linear infinite}
+.flow:hover .track,.flow:focus-within .track{animation-play-state:paused}
+@keyframes drift{to{transform:translateX(calc(-50% - 10px))}}
+.fc{width:340px;flex:none;border-radius:20px;background:linear-gradient(180deg,var(--card),var(--bg2));border:1px solid var(--line);padding:14px 14px 18px}
+.fc svg{display:block;width:100%;height:auto;border-radius:14px;background:radial-gradient(120% 90% at 50% 0%,#2f1f58,#170f2c);margin-bottom:16px}
+.fc.wide{border:1px solid transparent;background:linear-gradient(var(--card),var(--bg2)) padding-box,var(--grad) border-box}
+.fc.wide{width:480px}
+.fc h3{font-size:20px;line-height:1.25;margin-bottom:8px;letter-spacing:-.01em}
+.fc p{font-size:14.5px;color:var(--muted)}
+.fc .tag{font-family:var(--mono);font-size:11.5px;color:var(--violet);display:block;margin-bottom:6px}
+
+/* svg shared */
+.s-line{stroke:rgba(255,255,255,.25);fill:none}
+.s-fill{fill:rgba(255,255,255,.08)}
+.s-txt{font-family:var(--mono);font-size:9px;fill:#cfc6ec}
+.loop{stroke-dasharray:6 6;animation:dash 1.2s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-24}}
+.blink{animation:blink 1.6s ease-in-out infinite}
+@keyframes blink{50%{opacity:.25}}
+
+/* packages */
+.pk-head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+.arrows{display:flex;gap:8px}
+.arrows button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:18px;cursor:pointer}
+.arrows button:hover{border-color:var(--magenta)}
+.rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:26px 20px 18px;margin:0 -20px;scrollbar-width:thin;scrollbar-color:var(--indigo) transparent;-webkit-overflow-scrolling:touch}
+.rail::-webkit-scrollbar{height:6px}.rail::-webkit-scrollbar-thumb{background:var(--indigo);border-radius:6px}
+.pk{flex:0 0 min(340px,84vw);scroll-snap-align:center;position:relative;border-radius:24px;padding:26px 24px 24px;background:linear-gradient(180deg,var(--card),var(--bg2));border:1px solid var(--line);display:flex;flex-direction:column}
+.pk.hot{border:1px solid transparent;background:linear-gradient(var(--card),var(--bg2)) padding-box,var(--grad) border-box}
+.pk .ribbon{position:absolute;top:-13px;left:24px;font-family:var(--mono);font-size:11.5px;padding:5px 12px;border-radius:999px;background:var(--grad);color:#fff}
+.pk .code{font-family:var(--mono);color:var(--violet);font-size:13px}
+.pk h3{font-size:24px;margin:6px 0 4px}
+.pk .for{color:var(--muted);font-size:14px;min-height:42px}
+.price{margin:18px 0 4px;font-size:44px;font-weight:700;letter-spacing:-.02em}
+.price small{font-size:18px;font-weight:500;color:var(--muted);margin-left:4px}
+.once{font-family:var(--mono);font-size:12px;color:var(--muted);margin-bottom:18px}
+.pk ul{list-style:none;display:grid;gap:10px;margin-bottom:24px;font-size:14.5px}
+.pk li{display:flex;gap:10px}
+.pk li::before{content:"✓";color:var(--magenta);font-weight:700;flex:none}
+.pk li.panel{padding:10px 12px;border-radius:12px;background:rgba(99,102,241,.16);border:1px solid rgba(99,102,241,.45)}
+.pk li.panel b{color:#fff}
+.pk .btn{margin-top:auto;text-align:center}
+.pk:not(.hot) .btn{background:transparent;border:1px solid var(--indigo);box-shadow:none}
+.pk:not(.hot) .btn:hover{background:rgba(99,102,241,.18)}
+.dots{display:flex;gap:8px;justify-content:center;margin-top:6px}
+.dots i{width:8px;height:8px;border-radius:50%;background:var(--line);transition:.2s}
+.dots i.on{background:var(--magenta);width:22px;border-radius:6px}
+.hint{text-align:center;font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:10px}
+
+/* final */
+.final{margin:40px 0 20px;padding:38px 24px;border-radius:26px;text-align:center;background:linear-gradient(135deg,rgba(255,46,147,.18),rgba(99,102,241,.22));border:1px solid var(--line)}
+.final p{color:var(--muted);max-width:34em;margin:8px auto 0}
+footer{padding:26px 0 40px;text-align:center;font-family:var(--mono);font-size:12.5px;color:var(--muted)}
+footer a{color:var(--text)}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,40px);opacity:0;background:var(--card);border:1px solid var(--magenta);padding:12px 18px;border-radius:12px;font-size:14px;transition:.3s;z-index:9;max-width:90vw;text-align:center}
+.toast.show{transform:translate(-50%,0);opacity:1}
+
+
+.flow-hint{display:none;text-align:center;font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:8px}
+@media (max-width:760px){
+  .flow{overflow-x:auto;scroll-snap-type:x mandatory;-webkit-mask-image:none;mask-image:none;padding:6px 16px 10px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .flow::-webkit-scrollbar{display:none}
+  .track{animation:none!important;width:max-content;gap:14px}
+  .fc[aria-hidden]{display:none}
+  .fc{width:88vw;max-width:360px;scroll-snap-align:center;padding:12px 12px 18px}
+  .fc.wide{width:93vw;max-width:430px}
+  .fc h3{font-size:22px}.fc p{font-size:16px}.fc .tag{font-size:13px}
+  .flow-hint{display:block}
+}
+@media (prefers-reduced-motion:reduce){
+  .track{animation:none;overflow-x:auto;width:auto}
+  .flow{overflow-x:auto}.loop,.blink,.badge i{animation:none}html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="top">
+    <a class="logo" href="https://nexusbusiness.tech"><span>&lt;/&gt;</span>Nexus Business</a>
+    <a class="ig" href="https://instagram.com/nexus_biz">@nexus_biz</a>
+  </div>
+
+  <header class="hero">
+    <span class="badge"><i></i> Sadece 1 gün · 30 Kasım</span>
+    <h1>Yeni yıla <span class="gtext">yayında</span> girin.</h1>
+    <p class="lead">Bu fiyatlar yalnızca 1 gün geçerli: 30 Kasım gece 23:59'a kadar. Her pakette yönetim paneli var: siteyi yıllarca yazılımcıya ihtiyaç duymadan kendiniz düzenlersiniz.</p>
+    <div class="count" id="count" aria-live="off">
+      <div><b id="h">00</b><small>saat</small></div>
+      <div><b id="m">00</b><small>dakika</small></div>
+      <div><b id="s">00</b><small>saniye</small></div>
+    </div>
+    <div class="count-note" id="note">// teklifler sadece 1 gün sürer, bu gece 23:59'da biter</div>
+    <a class="btn" href="#paketler">Paketlere göz at ↓</a>
+  </header>
+
+  <section class="sec" aria-labelledby="neden">
+    <div class="eyebrow">// neden şimdi?</div>
+    <h2 id="neden">Müşteri sizi <span class="gtext">bulamıyorsa</span>, yok demektir.</h2>
+    <p class="sub">Bugünün müşterisi önce arar, sonra karar verir. Aşağıdakiler her gün yaşanıyor.</p>
+  </section>
+</div>
+
+<!-- AKAN KARTLAR -->
+<div class="flow" aria-label="Neden web sitesi gerekli">
+  <div class="track" id="track">
+
+    <!-- 1 GOOGLE -->
+    <article class="fc">
+      <svg viewBox="0 0 320 190" role="img" aria-label="Google'da arama yapılıyor, sonuçlarda rakipler var, işletmeniz yok">
+        <defs>
+          <linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#FF2E93"/><stop offset="1" stop-color="#6366F1"/></linearGradient>
+          <clipPath id="c1"><rect x="48" y="16" height="26" width="0"><animate attributeName="width" values="0;254;254;0" keyTimes="0;.32;.97;1" dur="7s" repeatCount="indefinite"/></rect></clipPath>
+        </defs>
+        <rect x="14" y="14" width="292" height="30" rx="15" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".25"/>
+        <circle cx="33" cy="28" r="6" fill="none" stroke="#cfc6ec" stroke-width="2"/><path d="M37.5 32.5 L43 38" stroke="#cfc6ec" stroke-width="2" stroke-linecap="round"/>
+        <g clip-path="url(#c1)"><text x="50" y="33" fill="#fff" style="font-family:var(--mono);font-size:13px">web sitesi yaptırmak istiyorum</text></g>
+        <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.34;.4;.95;1" dur="7s" repeatCount="indefinite"/>
+          <rect x="14" y="56" width="292" height="34" rx="8" fill="#fff" fill-opacity=".09"/><rect x="24" y="64" width="120" height="6" rx="3" fill="#9d93c4"/><rect x="24" y="76" width="200" height="5" rx="2.5" fill="#5f5388"/><text x="272" y="77" fill="#8a80b0" style="font-family:var(--mono);font-size:10.6px">rakip</text>
+        </g>
+        <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.42;.48;.95;1" dur="7s" repeatCount="indefinite"/>
+          <rect x="14" y="98" width="292" height="34" rx="8" fill="#fff" fill-opacity=".09"/><rect x="24" y="106" width="96" height="6" rx="3" fill="#9d93c4"/><rect x="24" y="118" width="170" height="5" rx="2.5" fill="#5f5388"/><text x="272" y="119" fill="#8a80b0" style="font-family:var(--mono);font-size:10.6px">rakip</text>
+        </g>
+        <g opacity="0"><animate attributeName="opacity" values="0;0;1;.35;1;.35;1;1;0" keyTimes="0;.52;.58;.66;.74;.82;.9;.97;1" dur="7s" repeatCount="indefinite"/>
+          <rect x="14" y="140" width="292" height="36" rx="8" fill="none" stroke="url(#g1)" stroke-width="2" stroke-dasharray="6 5"/>
+          <text x="160" y="163" text-anchor="middle" fill="#FF2E93" style="font-family:var(--mono);font-size:15.3px;font-weight:600">siz neredesiniz?</text>
+        </g>
+      </svg>
+      <span class="tag">// arama</span>
+      <h3>Müşteriler Google'da arıyor. Potansiyel müşterini kaçırma!</h3>
+      <p>Aradığında rakibini bulan kişi, sana hiç ulaşmadan karar verir.</p>
+    </article>
+
+    <!-- 2 YIĞIN GÖNDERİ -->
+    <article class="fc">
+      <svg viewBox="0 0 320 190" role="img" aria-label="Yığın gönderiler arasında dolanan müşteri yorulup vazgeçiyor">
+        <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1 L9 5 L0 9z" fill="#FF2E93"/></marker></defs>
+        <g transform="rotate(-9 60 100)"><rect x="22" y="56" width="74" height="74" rx="8" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".2"/></g>
+        <g transform="rotate(7 60 100)"><rect x="28" y="62" width="74" height="74" rx="8" fill="#fff" fill-opacity=".08" stroke="#fff" stroke-opacity=".2"/></g>
+        <rect x="30" y="58" width="74" height="74" rx="8" fill="#2d1f52" stroke="#fff" stroke-opacity=".3"/>
+        <rect x="38" y="66" width="58" height="34" rx="4" fill="#4a3a80"/><rect x="38" y="108" width="40" height="5" rx="2.5" fill="#9d93c4"/><rect x="38" y="118" width="52" height="5" rx="2.5" fill="#5f5388"/>
+        <text x="66" y="156" text-anchor="middle" fill="#cfc6ec" style="font-family:var(--mono);font-size:11.8px">yüzlerce gönderi</text>
+        <path d="M112 92 C 130 14, 212 14, 200 78 C 190 132, 128 122, 140 80 C 150 44, 220 48, 236 104" fill="none" stroke="#FF2E93" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 7" marker-end="url(#ar)"><animate attributeName="stroke-dashoffset" to="-28" dur="1.2s" repeatCount="indefinite"/></path>
+        <circle r="8" fill="#fff"><animateMotion dur="4.5s" repeatCount="indefinite" path="M112 92 C 130 14, 212 14, 200 78 C 190 132, 128 122, 140 80 C 150 44, 220 48, 236 104"/></circle>
+        <g transform="translate(272 100)"><circle cy="-22" r="13" fill="#3a2a68" stroke="#fff" stroke-opacity=".35"/><path d="M-6 -17 Q0 -12 6 -17" fill="none" stroke="#cfc6ec" stroke-width="2" stroke-linecap="round"/><circle cx="-4.5" cy="-26" r="1.8" fill="#cfc6ec"/><circle cx="4.5" cy="-26" r="1.8" fill="#cfc6ec"/>
+          <path d="M0 -9 v30 M0 0 l-12 11 M0 0 l12 11 M0 21 l-8 18 M0 21 l8 18" stroke="#cfc6ec" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+          <path d="M16 -34 q4 6 0 10 q-4 -4 0 -10z" fill="#6366F1"><animate attributeName="opacity" values="0;1;0" dur="1.6s" repeatCount="indefinite"/></path></g>
+        <text x="272" y="156" text-anchor="middle" fill="#FF2E93" style="font-family:var(--mono);font-size:13px;font-weight:600">vazgeçti ✕</text>
+      </svg>
+      <span class="tag">// yorgunluk</span>
+      <h3>Yığın gönderiler arasında hizmetlerini inceletirsen müşteri yorulur, vazgeçer.</h3>
+      <p>Fiyat, hizmet, iletişim tek yerde değilse müşteri bu döngüde kaybolur.</p>
+    </article>
+
+    <!-- 3 YÖNETİM PANELİ (geniş) -->
+    <article class="fc wide">
+      <svg viewBox="0 0 440 210" role="img" aria-label="Yönetim panelinde fiyat değiştiriliyor, site önizlemesi anında güncelleniyor">
+        <rect x="10" y="12" width="206" height="186" rx="12" fill="#1b1233" stroke="#6366F1" stroke-opacity=".6"/>
+        <circle cx="24" cy="26" r="3.5" fill="#FF2E93"/><circle cx="35" cy="26" r="3.5" fill="#A855F7"/><circle cx="46" cy="26" r="3.5" fill="#6366F1"/>
+        <text x="66" y="30" fill="#cfc6ec" style="font-family:var(--mono);font-size:11.2px">yönetim paneli</text>
+        <path d="M10 40 H216" stroke="#fff" stroke-opacity=".15"/>
+        <text x="24" y="60" fill="#9d93c4" style="font-family:var(--mono);font-size:10.6px">Ürün adı</text>
+        <rect x="24" y="66" width="178" height="26" rx="6" fill="#fff" fill-opacity=".08" stroke="#fff" stroke-opacity=".2"/><text x="34" y="83" fill="#fff" style="font-family:var(--sans);font-size:14.2px">Yaz Elbisesi</text>
+        <text x="24" y="110" fill="#9d93c4" style="font-family:var(--mono);font-size:10.6px">Fiyat</text>
+        <rect x="24" y="116" width="110" height="26" rx="6" fill="#fff" fill-opacity=".08" stroke="#FF2E93" stroke-width="1.5"><animate attributeName="stroke-opacity" values=".15;.15;1;1;.15" keyTimes="0;.18;.28;.6;.7" dur="8s" repeatCount="indefinite"/></rect>
+        <text x="34" y="133" fill="#fff" style="font-family:var(--sans);font-size:14.2px;font-weight:700">1.200 ₺<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.44;.45;.97;1" dur="8s" repeatCount="indefinite"/></text>
+        <text x="34" y="133" fill="#fff" opacity="0" style="font-family:var(--sans);font-size:14.2px;font-weight:700">990 ₺<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.44;.45;.97;1" dur="8s" repeatCount="indefinite"/></text>
+        <g transform="translate(67 170)"><rect x="-43" y="-14" width="86" height="28" rx="8" fill="url(#g1)"><animateTransform attributeName="transform" type="scale" values="1;1;.92;1;1" keyTimes="0;.62;.68;.74;1" dur="8s" repeatCount="indefinite"/></rect></g>
+        <text x="67" y="174" text-anchor="middle" fill="#fff" style="font-family:var(--sans);font-size:14.2px;font-weight:700">Kaydet</text>
+        <path d="M232 105 h26" stroke="url(#g1)" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 5"><animate attributeName="stroke-dashoffset" to="-18" dur="1s" repeatCount="indefinite"/></path>
+        <rect x="262" y="12" width="168" height="186" rx="12" fill="#fff" fill-opacity=".96"/>
+        <rect x="262" y="12" width="168" height="22" rx="12" fill="#ece8f8"/><rect x="262" y="24" width="168" height="10" fill="#ece8f8"/>
+        <rect x="276" y="19" width="80" height="8" rx="4" fill="#cbc3e6"/>
+        <rect x="276" y="44" width="140" height="88" rx="8" fill="url(#g1)" opacity=".85"/>
+        <path d="M312 118 q18 -46 36 0 z" fill="#fff" opacity=".35"/>
+        <text x="276" y="152" fill="#1E1233" style="font-family:var(--sans);font-size:14.2px;font-weight:700">Yaz Elbisesi</text>
+        <text x="276" y="174" fill="#FF2E93" style="font-family:var(--sans);font-size:20.1px;font-weight:700">1.200 ₺<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.66;.67;.97;1" dur="8s" repeatCount="indefinite"/></text>
+        <text x="276" y="174" fill="#FF2E93" opacity="0" style="font-family:var(--sans);font-size:20.1px;font-weight:700">990 ₺<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.66;.67;.97;1" dur="8s" repeatCount="indefinite"/></text>
+        <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.7;.74;.95;1" dur="8s" repeatCount="indefinite"/>
+          <rect x="340" y="160" width="80" height="24" rx="12" fill="#22c55e"/><text x="380" y="176" text-anchor="middle" fill="#fff" style="font-family:var(--mono);font-size:11.8px;font-weight:600">yayında ✓</text></g>
+        <g><animateMotion dur="8s" repeatCount="indefinite" keyTimes="0;.16;.3;.5;.62;.72;1" calcMode="linear" keyPoints="0;.15;.3;.5;.7;.85;1" path="M170 70 L120 133 L120 133 L100 172 L100 172 L160 190"/>
+          <path d="M0 0 L0 17 L5 13 L9 21 L12 19.5 L8 12 L14 12z" fill="#fff" stroke="#1E1233" stroke-width="1.2"/></g>
+      </svg>
+      <span class="tag">// yönetim paneli</span>
+      <h3>Siteni sen yönet. Yıllarca yazılımcıya ihtiyaç duymadan.</h3>
+      <p>Metni, fiyatı, fotoğrafı panelden değiştir. Kaydet'e bastığın an sitede yayında.</p>
+    </article>
+
+    <!-- 4 BEKLEME -->
+    <article class="fc">
+      <svg viewBox="0 0 320 190" role="img" aria-label="Yazılımcıyı beklemek günler sürer, panelden düzenlemek saniyeler">
+        <text x="18" y="30" fill="#9d93c4" style="font-family:var(--mono);font-size:13px">yazılımcıya mesaj at, sıra bekle</text>
+        <rect x="18" y="40" width="284" height="18" rx="9" fill="#fff" fill-opacity=".08"/>
+        <rect x="18" y="40" width="0" height="18" rx="9" fill="#6b6192"><animate attributeName="width" values="0;284;284;0" keyTimes="0;.85;.97;1" dur="7s" repeatCount="indefinite"/></rect>
+        <text x="296" y="73" text-anchor="end" fill="#9d93c4" style="font-family:var(--mono);font-size:13px">3 gün ⏳</text>
+        <text x="18" y="112" fill="#fff" style="font-family:var(--mono);font-size:13px">panelden kendin değiştir</text>
+        <rect x="18" y="122" width="284" height="18" rx="9" fill="#fff" fill-opacity=".08"/>
+        <rect x="18" y="122" width="0" height="18" rx="9" fill="url(#g1)"><animate attributeName="width" values="0;0;284;284;0" keyTimes="0;.05;.12;.97;1" dur="7s" repeatCount="indefinite"/></rect>
+        <g transform="translate(262 168)" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.12;.16;.97;1" dur="7s" repeatCount="indefinite"/>
+          <circle r="14" fill="#22c55e"/><path d="M-6 0 l4.5 5 l8 -10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+        <text x="18" y="173" fill="#FF2E93" style="font-family:var(--mono);font-size:13px;font-weight:600">10 saniye</text>
+      </svg>
+      <span class="tag">// bağımsızlık</span>
+      <h3>Küçük bir değişiklik için günlerce beklemek yok.</h3>
+      <p>Fiyat güncellemesi, yeni duyuru, yeni fotoğraf: yazılımcıya yazmadan sen yaparsın.</p>
+    </article>
+
+    <!-- 5 GÜVEN -->
+    <article class="fc">
+      <svg viewBox="0 0 320 190" role="img" aria-label="Tarayıcıda site, onay mührü basılıyor">
+        <rect x="30" y="16" width="260" height="158" rx="12" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".25"/>
+        <path d="M30 42 H290" stroke="#fff" stroke-opacity=".2"/><circle cx="46" cy="29" r="4" fill="#FF2E93"/><circle cx="60" cy="29" r="4" fill="#A855F7"/><circle cx="74" cy="29" r="4" fill="#6366F1"/>
+        <rect x="94" y="22" width="170" height="14" rx="7" fill="#fff" fill-opacity=".1"/><text x="104" y="33" fill="#cfc6ec" style="font-family:var(--mono);font-size:11.2px">markaniz.com</text>
+        <rect x="48" y="58" width="110" height="12" rx="6" fill="#9d93c4"/><rect x="48" y="78" width="150" height="7" rx="3.5" fill="#5f5388"/><rect x="48" y="92" width="126" height="7" rx="3.5" fill="#5f5388"/><rect x="48" y="118" width="84" height="26" rx="8" fill="url(#g1)"/>
+        <g transform="translate(236 118)"><g><animateTransform attributeName="transform" type="scale" values="0;0;1.25;1;1;0" keyTimes="0;.1;.25;.33;.9;1" dur="5s" repeatCount="indefinite"/>
+          <circle r="34" fill="#6366F1" fill-opacity=".28" stroke="#818cf8" stroke-width="3"/><path d="M-15 0 l10 11 l20 -23" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+      </svg>
+      <span class="tag">// güven</span>
+      <h3>Sitesi olan işletmeye daha çabuk güvenilir.</h3>
+      <p>Adresin, fiyatın ve işin tek bakışta görünür; müşteri tereddüt etmez.</p>
+    </article>
+
+    <!-- 6 DM'DE KAYIP -->
+    <article class="fc">
+      <svg viewBox="0 0 320 190" role="img" aria-label="Mesaj kutusunda sorular birikiyor, cevap gelmeyince müşteri başka yere gidiyor">
+        <g><animate attributeName="opacity" values="0;1;1;1;0" keyTimes="0;.08;.5;.95;1" dur="7s" repeatCount="indefinite"/><rect x="16" y="14" width="190" height="28" rx="14" fill="#fff" fill-opacity=".12"/><text x="28" y="32" fill="#fff" style="font-family:var(--mono);font-size:12.4px">fiyat alabilir miyim?</text></g>
+        <g><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.14;.22;.95;1" dur="7s" repeatCount="indefinite"/><rect x="16" y="52" width="160" height="28" rx="14" fill="#fff" fill-opacity=".12"/><text x="28" y="70" fill="#fff" style="font-family:var(--mono);font-size:12.4px">hizmetler neler?</text></g>
+        <g><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.26;.34;.95;1" dur="7s" repeatCount="indefinite"/><rect x="16" y="90" width="192" height="28" rx="14" fill="#fff" fill-opacity=".12"/><text x="28" y="108" fill="#fff" style="font-family:var(--mono);font-size:12.4px">nerede çalışıyorsunuz?</text></g>
+        <g opacity="0"><animate attributeName="opacity" values="0;0;1;.3;1;.3;1;0" keyTimes="0;.4;.46;.54;.62;.7;.78;1" dur="7s" repeatCount="indefinite"/><rect x="226" y="40" width="80" height="46" rx="14" fill="none" stroke="#FF2E93" stroke-width="2" stroke-dasharray="5 5"/><text x="266" y="68" text-anchor="middle" fill="#FF2E93" style="font-family:var(--mono);font-size:15.3px;font-weight:600">cevap?</text></g>
+        <g transform="translate(60 152)"><circle r="17" fill="none" stroke="#cfc6ec" stroke-width="2.5"/><path d="M0 -9 V0" stroke="#cfc6ec" stroke-width="2.5" stroke-linecap="round"/><path d="M0 0 L8 5" stroke="#FF2E93" stroke-width="2.5" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="2.4s" repeatCount="indefinite"/></path></g>
+        <g><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.6;.7;.95;1" dur="7s" repeatCount="indefinite"/><text x="92" y="157" fill="#cfc6ec" style="font-family:var(--mono);font-size:13px">3 saat sonra müşteri</text>
+        <text x="92" y="173" fill="#FF2E93" style="font-family:var(--mono);font-size:13px;font-weight:600">başka yerde →</text></g>
+      </svg>
+      <span class="tag">// DM'de kayıp</span>
+      <h3>Aynı soruyu tek tek cevaplamak vakit alır; vakit müşteri kaybettirir.</h3>
+      <p>Sık sorulanlar sitede hazır dursun, sen sadece ciddi talebe yaz.</p>
+    </article>
+
+    <!-- 7 7/24 -->
+    <article class="fc">
+      <svg viewBox="0 0 320 190" role="img" aria-label="Gece olduğunda bile açık duran dükkan, siparişler geliyor">
+        <rect width="320" height="190" fill="#170f2c"><animate attributeName="fill" values="#3b2a7a;#170f2c;#170f2c;#3b2a7a" keyTimes="0;.35;.75;1" dur="8s" repeatCount="indefinite"/></rect>
+        <circle r="13" fill="#fde68a"><animateMotion dur="8s" repeatCount="indefinite" path="M20 100 Q160 -40 300 100"/><animate attributeName="fill" values="#fde68a;#e5e7ff;#e5e7ff;#fde68a" keyTimes="0;.4;.75;1" dur="8s" repeatCount="indefinite"/></circle>
+        <g fill="#fff"><circle cx="40" cy="30" r="1.5"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.4;.75;1" dur="8s" repeatCount="indefinite"/></circle><circle cx="270" cy="24" r="1.5"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.4;.75;1" dur="8s" repeatCount="indefinite"/></circle><circle cx="210" cy="50" r="1.2"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.4;.75;1" dur="8s" repeatCount="indefinite"/></circle></g>
+        <rect x="90" y="104" width="140" height="70" fill="#261845" stroke="#fff" stroke-opacity=".25"/>
+        <path d="M82 104 L90 82 H230 L238 104z" fill="url(#g1)"/><path d="M110 104 L114 82 M134 104 L138 82 M158 104 L160 82 M182 104 L182 82 M206 104 L206 82" stroke="#fff" stroke-opacity=".35"/>
+        <rect x="108" y="116" width="56" height="58" fill="#120B21"/><rect x="178" y="118" width="38" height="24" rx="4" fill="#fde68a" fill-opacity=".85"/>
+        <rect x="196" y="150" width="34" height="16" rx="8" fill="#22c55e"/><text x="213" y="162" text-anchor="middle" fill="#fff" style="font-family:var(--mono);font-size:10.6px;font-weight:700">AÇIK</text>
+        <text x="40" y="178" fill="#fff" style="font-family:var(--mono);font-size:15.3px;font-weight:700" opacity="0">7/24<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.35;.42;.75;1" dur="8s" repeatCount="indefinite"/></text>
+        <g opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;.45;.55;.7;1" dur="8s" repeatCount="indefinite"/><rect x="236" y="96" width="70" height="22" rx="11" fill="#FF2E93"><animateTransform attributeName="transform" type="translate" values="0 10;0 -18" keyTimes="0;1" dur="8s" repeatCount="indefinite" additive="sum"/></rect></g>
+        <text x="271" y="111" text-anchor="middle" fill="#fff" style="font-family:var(--mono);font-size:11.8px;font-weight:700" opacity="0">+1 sipariş<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;.45;.55;.7;1" dur="8s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 10;0 -18" dur="8s" repeatCount="indefinite"/></text>
+      </svg>
+      <span class="tag">// kapanmayan dükkan</span>
+      <h3>Sen uyurken de satış yapan bir vitrin.</h3>
+      <p>Site gece 02:00'de de açık; sipariş sabaha panelinde seni bekler.</p>
+    </article>
+
+    <!-- 8 YILBAŞI -->
+    <article class="fc">
+      <svg viewBox="0 0 320 190" role="img" aria-label="Takvimde 31 Aralık işaretli, havai fişek patlıyor">
+        <rect x="80" y="18" width="160" height="154" rx="14" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".25"/>
+        <path d="M80 32 a14 14 0 0 1 14 -14 H226 a14 14 0 0 1 14 14 V50 H80z" fill="url(#g1)"/>
+        <text x="160" y="40" text-anchor="middle" fill="#fff" style="font-family:var(--mono);font-size:15.3px;font-weight:700">ARALIK</text>
+        <g fill="#9d93c4">
+          <circle cx="104" cy="76" r="3"/><circle cx="132" cy="76" r="3"/><circle cx="160" cy="76" r="3"/><circle cx="188" cy="76" r="3"/><circle cx="216" cy="76" r="3"/>
+          <circle cx="104" cy="102" r="3"/><circle cx="132" cy="102" r="3"/><circle cx="160" cy="102" r="3"/><circle cx="188" cy="102" r="3"/><circle cx="216" cy="102" r="3"/>
+          <circle cx="104" cy="128" r="3"/><circle cx="132" cy="128" r="3"/><circle cx="160" cy="128" r="3"/><circle cx="188" cy="128" r="3"/><circle cx="216" cy="128" r="3"/>
+          <circle cx="104" cy="154" r="3"/><circle cx="132" cy="154" r="3"/><circle cx="160" cy="154" r="3"/></g>
+        <g transform="translate(188 154)">
+          <circle r="14" fill="none" stroke="#FF2E93" stroke-width="3"><animate attributeName="r" values="8;15;15;8" keyTimes="0;.3;.9;1" dur="3.5s" repeatCount="indefinite"/></circle>
+          <text y="4" text-anchor="middle" fill="#fff" style="font-family:var(--mono);font-size:13px;font-weight:700">31</text></g>
+        <g transform="translate(188 154)" stroke-linecap="round" stroke-width="3">
+          <g stroke="#FF2E93"><path d="M0 -26 V-42"/><path d="M0 26 V42"/><path d="M-26 0 H-42"/><path d="M26 0 H42"/></g>
+          <g stroke="#6366F1"><path d="M18 -18 L30 -30"/><path d="M-18 18 L-30 30"/><path d="M-18 -18 L-30 -30"/><path d="M18 18 L30 30"/></g>
+          <animateTransform attributeName="transform" type="scale" values="0;0;.8;.85" keyTimes="0;.25;.55;1" dur="3.5s" repeatCount="indefinite" additive="sum"/>
+          <animate attributeName="opacity" values="0;0;1;0" keyTimes="0;.25;.55;1" dur="3.5s" repeatCount="indefinite"/>
+        </g>
+      </svg>
+      <span class="tag">// zamanlama</span>
+      <h3>Yılbaşı alışverişi başlamadan yayında ol.</h3>
+      <p>Aralıkta herkes arıyor, kıyaslıyor, sipariş veriyor. Sitenin o sırada hazır olması gerekir.</p>
+    </article>
+
+  </div>
+</div>
+
+<div class="flow-hint">kaydırın ⟷</div>
+
+<div class="wrap">
+  <section class="sec" id="paketler" aria-labelledby="pk">
+    <div class="pk-head">
+      <div>
+        <div class="eyebrow">// sadece 1 gün: 30 kasım</div>
+        <h2 id="pk">Üç paket, <span class="gtext">tek ekip, tek dil.</span></h2>
+        <p class="sub">Sağa kaydırarak paketleri karşılaştırın. Her pakette yönetim paneli dahil.</p>
+      </div>
+      <div class="arrows">
+        <button id="prev" aria-label="Önceki paket">←</button>
+        <button id="next" aria-label="Sonraki paket">→</button>
+      </div>
+    </div>
+
+    <div class="rail" id="rail" tabindex="0" aria-label="Paketler, yatay kaydırılabilir">
+
+      <article class="pk" data-name="Vitrin Paketi">
+        <span class="code">&lt;vitrin /&gt;</span>
+        <h3>Vitrin Paketi</h3>
+        <p class="for">Google'da görünmek ve güven vermek isteyen işletmeler için.</p>
+        <div class="price" data-price="7900">0<small>₺</small></div>
+        <div class="once">// tek seferlik · sadece 1 gün geçerli</div>
+        <ul>
+          <li>Tek sayfa tanıtım sitesi</li><li>Mobil uyumlu modern tasarım</li><li>WhatsApp ve Instagram yönlendirme butonları</li><li>Temel SEO ve Google'da görünürlük ayarı</li><li class="panel"><span><b>Yönetim paneli dahil:</b> yazı, fiyat ve fotoğrafı yazılımcıya ihtiyaç duymadan siz değiştirirsiniz.</span></li>
+        </ul>
+        <button class="btn" data-pk="Vitrin Paketi">Bu paketi istiyorum</button>
+      </article>
+
+      <article class="pk hot" data-name="Büyüme Paketi">
+        <span class="ribbon">// en çok tercih edilen</span>
+        <span class="code">&lt;buyume /&gt;</span>
+        <h3>Büyüme Paketi</h3>
+        <p class="for">Hizmetlerini, galerisini ve referanslarını düzenli sunmak isteyenler için.</p>
+        <div class="price" data-price="13800">0<small>₺</small></div>
+        <div class="once">// tek seferlik · sadece 1 gün geçerli</div>
+        <ul>
+          <li>Çok sayfalı profesyonel web sitesi</li><li>Hizmetler, hakkımızda, galeri, iletişim</li><li>Teklif / randevu formu</li><li>SEO ve hız optimizasyonu</li><li class="panel"><span><b>Yönetim paneli dahil:</b> sayfaları, galeriyi ve fiyatları kod bilmeden siz güncellersiniz.</span></li>
+        </ul>
+        <button class="btn" data-pk="Büyüme Paketi">Bu paketi istiyorum</button>
+      </article>
+
+      <article class="pk" data-name="E-Ticaret Paketi">
+        <span class="code">&lt;e-ticaret /&gt;</span>
+        <h3>E-Ticaret Paketi</h3>
+        <p class="for">Ürünlerini online satmak ve siparişleri tek panelden yönetmek isteyenler için.</p>
+        <div class="price" data-price="26000">0<small>₺</small></div>
+        <div class="once">// tek seferlik · sadece 1 gün geçerli</div>
+        <ul>
+          <li>Ürün, kategori ve stok yönetimi</li><li>Sepet ve güvenli ödeme altyapısı</li><li>Sipariş takibi ve kargo entegrasyonu</li><li>Mobil uyumlu mağaza ve SEO</li><li class="panel"><span><b>Yönetim paneli dahil:</b> ürün ekler, fiyat ve stok değiştirirsiniz, yazılımcı gerekmez.</span></li>
+        </ul>
+        <button class="btn" data-pk="E-Ticaret Paketi">Bu paketi istiyorum</button>
+      </article>
+
+    </div>
+    <div class="dots" id="dots"><i class="on"></i><i></i><i></i></div>
+    <div class="hint">kaydırın ⟷ ya da oklara dokunun</div>
+  </section>
+
+  <section class="final">
+    <div class="eyebrow">// son çağrı</div>
+    <h2>Bugün yazın, <span class="gtext">yeni yıla hazır girin.</span></h2>
+    <p>Bir paket seçin, size Instagram'dan dönelim. Bu teklifler sadece 1 gün sürer: yalnızca 30 Kasım'da geçerli.</p>
+    <a class="btn" href="https://ig.me/m/nexus_biz" id="dm">Instagram'dan yaz →</a>
+  </section>
+
+  <footer>
+    <a href="https://nexusbusiness.tech">nexusbusiness.tech</a> · <a href="https://instagram.com/nexus_biz">@nexus_biz</a><br>
+    Tek ekip, tek dil. Şeffaf süreç.
+  </footer>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function(){
+  // Akan kartlar: içeriği çoğalt (kesintisiz döngü)
+  var track=document.getElementById('track');
+  var cards=[].slice.call(track.children);
+  cards.forEach(function(c){var d=c.cloneNode(true);d.setAttribute('aria-hidden','true');
+    [].forEach.call(d.querySelectorAll('[id]'),function(n){n.removeAttribute('id')});track.appendChild(d)});
+
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches){[].forEach.call(document.querySelectorAll('.fc svg'),function(v){try{v.pauseAnimations()}catch(e){}})}
+
+
+  // Mobilde kartlar 3 saniyede bir kendiliğinden ilerler
+  (function(){
+    var flow=document.querySelector('.flow'),mq=matchMedia('(max-width:760px)'),rm=matchMedia('(prefers-reduced-motion: reduce)');
+    var list=[].slice.call(track.querySelectorAll('.fc:not([aria-hidden])')),i=0,pausedUntil=0,timer=null;
+    function go(n){var c=list[n];flow.scrollTo({left:c.offsetLeft-(flow.clientWidth-c.offsetWidth)/2,behavior:'smooth'})}
+    function cur(){var mid=flow.scrollLeft+flow.clientWidth/2,b=0,bd=1e9;list.forEach(function(c,k){var d=Math.abs(c.offsetLeft+c.offsetWidth/2-mid);if(d<bd){bd=d;b=k}});return b}
+    function hold(){pausedUntil=Date.now()+6000}
+    ['touchstart','pointerdown','wheel'].forEach(function(e){flow.addEventListener(e,hold,{passive:true})});
+    function tickAuto(){
+      if(!mq.matches||rm.matches||document.hidden||Date.now()<pausedUntil)return;
+      i=(cur()+1)%list.length;go(i);
+    }
+    timer=setInterval(tickAuto,3000);
+  })();
+
+  // GoatCounter: sayfa görüntüleme + tıklama olayları (kod config.js'de)
+  (function(){
+    var code=window.NEXUS_GC;
+    if(code){var g=document.createElement('script');g.async=true;g.dataset.goatcounter='https://'+code+'.goatcounter.com/count';g.src='//gc.zgo.at/count.js';document.head.appendChild(g)}
+    window.nxEvent=function(name,title){try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:name,title:title||name,event:true})}catch(e){}};
+    document.addEventListener('click',function(e){
+      var b=e.target.closest('[data-pk]');if(b){nxEvent('paket-'+b.dataset.pk.toLowerCase().replace(/ü/g,'u').replace(/ı/g,'i').replace(/[^a-z0-9]+/g,'-').replace(/-paketi$/,''),'Paket: '+b.dataset.pk);return}
+      if(e.target.closest('#dm'))nxEvent('dm-son-cagri','Instagram: son çağrı');
+      else if(e.target.closest('#next,#prev'))nxEvent('paket-kaydir','Paketleri kaydırdı');
+    });
+  })();
+
+  // Fiyatlar
+  var fmt=new Intl.NumberFormat('tr-TR');
+  [].forEach.call(document.querySelectorAll('.price'),function(p){
+    p.firstChild.nodeValue=fmt.format(+p.dataset.price)+' ';
+  });
+
+  // Geri sayım: 30 Kasım 23:59:59 (İstanbul, UTC+3)
+  var end=new Date('2026-11-30T23:59:59+03:00').getTime();
+  var h=document.getElementById('h'),m=document.getElementById('m'),s=document.getElementById('s'),note=document.getElementById('note');
+  function pad(n){return String(n).padStart(2,'0')}
+  function tick(){
+    var left=Math.max(0,end-Date.now());
+    h.textContent=pad(Math.floor(left/3600000));
+    m.textContent=pad(Math.floor(left%3600000/60000));
+    s.textContent=pad(Math.floor(left%60000/1000));
+    if(left===0){note.textContent='// kampanya sona erdi, güncel fiyat için bize yazın'}
+  }
+  tick();setInterval(tick,1000);
+
+  // Paket rayı
+  var rail=document.getElementById('rail'),dots=[].slice.call(document.querySelectorAll('#dots i')),pk=[].slice.call(rail.children);
+  function step(dir){var w=pk[0].getBoundingClientRect().width+20;rail.scrollBy({left:dir*w,behavior:'smooth'})}
+  document.getElementById('prev').onclick=function(){step(-1)};
+  document.getElementById('next').onclick=function(){step(1)};
+  rail.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){step(1);e.preventDefault()}if(e.key==='ArrowLeft'){step(-1);e.preventDefault()}});
+  function upd(){
+    var c=rail.scrollLeft+rail.clientWidth/2,best=0,bd=1e9;
+    pk.forEach(function(p,i){var d=Math.abs(p.offsetLeft+p.offsetWidth/2-c);if(d<bd){bd=d;best=i}});
+    dots.forEach(function(d,i){d.classList.toggle('on',i===best)});
+  }
+  rail.addEventListener('scroll',upd,{passive:true});
+  // Açılışta ortadaki (öne çıkan) paketi göster
+  window.addEventListener('load',function(){
+    if(innerWidth<760){rail.scrollLeft=pk[1].offsetLeft-(rail.clientWidth-pk[1].offsetWidth)/2}upd();
+  });
+
+  // Paket butonu: mesajı kopyala + Instagram DM aç
+  var toast=document.getElementById('toast');
+  function show(t){toast.textContent=t;toast.classList.add('show');setTimeout(function(){toast.classList.remove('show')},4200)}
+  [].forEach.call(document.querySelectorAll('[data-pk]'),function(b){
+    b.addEventListener('click',function(){
+      var msg='Merhaba, 30 Kasım fırsatından '+b.dataset.pk+' için yararlanmak istiyorum.';
+      try{navigator.clipboard.writeText(msg)}catch(e){}
+      show('Mesaj kopyalandı. Instagram açılınca yapıştırıp gönderin.');
+      setTimeout(function(){window.open('https://ig.me/m/nexus_biz','_blank','noopener')},900);
+    });
+  });
+})();
+</script>
+</body>
+</html>

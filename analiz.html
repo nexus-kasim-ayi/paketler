@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Nexus · Teklif sayfası analizi</title>
+<meta name="theme-color" content="#120B21">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<script src="config.js"></script>
+<style>
+:root{--bg:#120B21;--bg2:#1E1233;--card:#261845;--line:rgba(255,255,255,.1);--text:#F4F0FF;--muted:#B5A9D6;--magenta:#FF2E93;--indigo:#6366F1;--violet:#A855F7;--grad:linear-gradient(120deg,#FF2E93,#6366F1);--mono:'JetBrains Mono',ui-monospace,monospace;--sans:'Space Grotesk',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);background:var(--bg);color:var(--text);line-height:1.5;min-height:100vh;background-image:radial-gradient(50rem 26rem at 90% -10%,rgba(99,102,241,.22),transparent 60%),radial-gradient(40rem 24rem at -10% 10%,rgba(255,46,147,.14),transparent 60%)}
+.wrap{max-width:980px;margin:0 auto;padding:20px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:6px 0 22px}
+.logo{font-weight:700}.logo span{font-family:var(--mono);color:var(--magenta);margin-right:6px}
+h1{font-size:clamp(26px,5vw,40px);letter-spacing:-.02em}
+.sub{color:var(--muted);font-size:14px;margin-top:4px}
+.mono{font-family:var(--mono)}
+.range{display:flex;gap:6px;margin:18px 0}
+.range button,.btn{font-family:var(--sans);font-size:14px;color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:9px 16px;cursor:pointer;text-decoration:none}
+.range button.on{background:var(--grad);border-color:transparent;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.stat{background:linear-gradient(180deg,var(--card),var(--bg2));border:1px solid var(--line);border-radius:18px;padding:18px}
+.stat small{display:block;font-family:var(--mono);font-size:12px;color:var(--muted)}
+.stat b{display:block;font-size:40px;letter-spacing:-.02em;margin-top:6px}
+.stat em{font-style:normal;font-size:13px;color:var(--muted)}
+.panel{margin-top:16px;background:linear-gradient(180deg,var(--card),var(--bg2));border:1px solid var(--line);border-radius:20px;padding:20px}
+.panel h2{font-size:18px;margin-bottom:14px}
+.bars{display:flex;align-items:flex-end;gap:6px;height:170px}
+.bar{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}
+.bar i{display:block;width:100%;border-radius:6px 6px 2px 2px;background:var(--grad);min-height:3px;transition:height .5s}
+.bar span{font-family:var(--mono);font-size:10px;color:var(--muted);margin-top:6px;white-space:nowrap}
+.bar u{text-decoration:none;font-family:var(--mono);font-size:11px;margin-bottom:4px}
+.row{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.row:first-of-type{border-top:0}
+.row .meter{grid-column:1/-1;height:8px;border-radius:4px;background:rgba(255,255,255,.08);overflow:hidden}
+.row .meter i{display:block;height:100%;width:0;background:var(--grad);transition:width .6s}
+.row b{font-size:22px}
+.note .btn{display:block;text-align:center;border-radius:14px;padding:14px 16px}
+.note{font-size:13px;color:var(--muted);margin-top:14px}
+.setup{margin-top:16px;padding:20px;border-radius:18px;border:1px dashed var(--magenta);background:rgba(255,46,147,.08)}
+.setup code{font-family:var(--mono);background:rgba(0,0,0,.35);padding:2px 6px;border-radius:6px}
+.setup ol{margin:10px 0 0 20px;display:grid;gap:6px}
+.hidden{display:none}
+.live{font-family:var(--mono);font-size:12px;color:var(--muted)}
+.live i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#22c55e;margin-right:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div><div class="logo"><span>&lt;/&gt;</span>Nexus Business</div>
+      <h1>Teklif sayfası analizi</h1>
+      <p class="sub">Yılbaşı öncesi son gün fırsatı sayfasına gelenler ve tıklananlar.</p></div>
+    <div class="live" id="live"><i></i><span id="upd">yükleniyor…</span></div>
+  </header>
+
+  <div class="setup hidden" id="setup">
+    <b>Sayaç henüz bağlı değil.</b> Sayılar GoatCounter'dan gelir. Bir kez kurman yeterli:
+    <ol>
+      <li><a href="https://www.goatcounter.com/signup" style="color:#ffb3d6">goatcounter.com</a>'da ücretsiz hesap aç, bir kod seç (örn. <code>nexusbiz</code>).</li>
+      <li>GoatCounter &gt; Settings &gt; "Allow adding visitor counts on your website" seçeneğini aç.</li>
+      <li><code>config.js</code> dosyasında <code>window.NEXUS_GC = 'kodun'</code> yaz ve kaydet.</li>
+    </ol>
+  </div>
+
+  <div id="main" class="hidden">
+    <div class="range" role="group" aria-label="Zaman aralığı">
+      <button data-d="1" class="on">Bugün</button><button data-d="7">7 gün</button><button data-d="14">14 gün</button><button data-d="30">30 gün</button>
+    </div>
+    <div class="grid">
+      <div class="stat"><small>// sayfa görüntüleme</small><b id="s-view">–</b><em id="s-view-t"></em></div>
+      <div class="stat"><small>// paket tıklaması</small><b id="s-click">–</b><em>"Bu paketi istiyorum"</em></div>
+      <div class="stat"><small>// DM çağrısı</small><b id="s-dm">–</b><em>"Instagram'dan yaz"</em></div>
+      <div class="stat"><small>// tıklama oranı</small><b id="s-rate">–</b><em>tıklama / görüntüleme</em></div>
+    </div>
+
+    <div class="panel"><h2>Günlük ziyaret</h2><div class="bars" id="bars"></div></div>
+
+    <div class="panel"><h2>Hangi paket ilgi görüyor?</h2>
+      <div id="pk"></div>
+      <p class="note">Sayılar seçili zaman aralığına göredir. GoatCounter veriyi birkaç dakika gecikmeli işleyebilir.</p>
+    </div>
+
+    <p class="note"><a class="btn" id="panel" href="#" target="_blank" rel="noopener">GoatCounter panelini aç (ülke, cihaz, nereden geldi)</a></p>
+  </div>
+</div>
+
+<script>
+(function(){
+  var code=window.NEXUS_GC,$=function(i){return document.getElementById(i)};
+  if(!code){$('setup').classList.remove('hidden');$('upd').textContent='sayaç bağlı değil';return}
+  $('main').classList.remove('hidden');$('panel').href='https://'+code+'.goatcounter.com';
+  var base='https://'+code+'.goatcounter.com/counter/';
+  var PK=[['paket-vitrin','Vitrin Paketi'],['paket-buyume','Büyüme Paketi'],['paket-e-ticaret','E-Ticaret Paketi']];
+  var days=1;
+  function iso(d){var z=new Date(d.getTime()-d.getTimezoneOffset()*60000);return z.toISOString().slice(0,10)}
+  function ago(n){var d=new Date();d.setDate(d.getDate()-n);return d}
+  function num(t){return parseInt(String(t).replace(/\D/g,''),10)||0}
+  function get(path,from,to){
+    var q='?start='+iso(from)+'&end='+iso(to);
+    return fetch(base+encodeURIComponent(path)+'.json'+q,{cache:'no-store'}).then(function(r){return r.ok?r.json():{count:'0'}}).then(function(j){return num(j.count)}).catch(function(){return 0});
+  }
+  function fmt(n){return n.toLocaleString('tr-TR')}
+  var load=async function(){
+    var from=ago(days-1),to=new Date();
+    var res=await Promise.all([get('TOTAL',from,to),get('dm-son-cagri',from,to)].concat(PK.map(function(p){return get(p[0],from,to)})));
+    var view=res[0],dm=res[1],pk=res.slice(2),click=pk.reduce(function(a,b){return a+b},0);
+    $('s-view').textContent=fmt(view);$('s-click').textContent=fmt(click);$('s-dm').textContent=fmt(dm);
+    $('s-rate').textContent=view?('%'+(Math.min(100,(click+dm)/view*100)).toFixed(1).replace('.',',')):'–';
+    $('s-view-t').textContent=days===1?'bugün':'son '+days+' gün';
+    var max=Math.max.apply(null,pk.concat([1]));
+    $('pk').innerHTML=PK.map(function(p,i){return '<div class="row"><span>'+p[1]+'</span><b>'+fmt(pk[i])+'</b><div class="meter"><i style="width:'+Math.round(pk[i]/max*100)+'%"></i></div></div>'}).join('');
+    // günlük çubuklar (en az 7 gün)
+    var n=Math.max(days,7),dd=[];for(var k=n-1;k>=0;k--)dd.push(ago(k));
+    var vals=await Promise.all(dd.map(function(d){return get('TOTAL',d,d)}));
+    var m=Math.max.apply(null,vals.concat([1]));
+    $('bars').innerHTML=vals.map(function(v,i){var d=dd[i];return '<div class="bar"><u>'+(v||'')+'</u><i style="height:'+Math.max(2,Math.round(v/m*130))+'px"></i><span>'+d.getDate()+'.'+(d.getMonth()+1)+'</span></div>'}).join('');
+    $('upd').textContent='son güncelleme '+new Date().toLocaleTimeString('tr-TR',{hour:'2-digit',minute:'2-digit'});
+  };
+  document.querySelector('.range').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+    [].forEach.call(this.children,function(x){x.classList.toggle('on',x===b)});days=+b.dataset.d;load()});
+  load();setInterval(load,30000);
+})();
+</script>
+</body>
+</html>
